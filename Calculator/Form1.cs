@@ -21,43 +21,7 @@ namespace Calculator
             string tempDisplayText = txtDisplay.Text;
             double total = 0;
             string[]? tempArray = null;
-            //string[] operators = { "+", "-", "*", "/" };+
 
-
-            /*tempArray = tempDisplayText.Split(operators);
-
-             if (tempDisplayText.Length == 1)
-             {
-                 if (double.TryParse(tempDisplayText, out double result))
-                 {
-                     total = result;
-                 }
-                 else if (operators.Any(word => tempDisplayText.Contains(word)))
-                 {
-                     anotherTempDisplayText = "0" + tempDisplayText;
-                     tempDisplayText = anotherTempDisplayText;
-                     total = 0;
-                 }
-             }*/
-
-            /*if (count > 0)
-            {
-                if (sOperator.CompareTo("+") == 0)
-                {
-                    total = double.Parse(txtTotal.Text) + double.Parse(tempArray[0]);
-                }
-                else if (tempDisplayText.Contains('-'))
-                {
-                    total = double.Parse(tempArray[0]) - double.Parse(tempArray[1]);
-                }
-                else if (tempDisplayText.Contains('*'))
-                {
-                    total = double.Parse(tempArray[0]) * double.Parse(tempArray[1]); 
-                }
-                else if (tempDisplayText.Contains('/'))
-                {
-                    total = double.Parse(tempArray[0]) / double.Parse(tempArray[1]);
-                }*/
             if (operators.Any(word => tempDisplayText.Contains(word)))
             {
                 tempArray = Regex.Split(tempDisplayText, operators);
@@ -68,17 +32,17 @@ namespace Calculator
                 int countS = tempDisplayText.AsSpan().Count('-');
                 int countMod = tempDisplayText.AsSpan().Count('%');
 
-                Debug.WriteLine("arrayList length: " + tempArrayList.Count);
+               // Debug.WriteLine("arrayList length: " + tempArrayList.Count);
                 for (int x = 0; x < tempArrayList.Count; x++)
                 {
                     double num1 = 0;
                     double num2 = 0;
-                    Debug.WriteLine("x: {0} x+1:{1} x-1:{2}", x, x + 1, x - 1);
+                   // Debug.WriteLine("x: {0} x+1:{1} x-1:{2}", x, x + 1, x - 1);
 
                     if (x > 0)
                     {
 
-                        Debug.WriteLine("num1:{0} num2:{1}", num1, num2);
+                       // Debug.WriteLine("num1:{0} num2:{1}", num1, num2);
                         if (countD > 0)
                         {
                             if (tempArrayList[x]?.ToString() == "/")
@@ -195,68 +159,10 @@ namespace Calculator
                         }
 
                     }
-                }
-                /* if (tempArray.Length == 2)
-                 {
-                     if (tempDisplayText.Contains('+'))
-                     {
-                         total = double.Parse(tempArray[0]) + double.Parse(tempArray[1]);
-                     }
-                     else if (tempDisplayText.Contains('-'))
-                     {
-                         total = double.Parse(tempArray[0]) - double.Parse(tempArray[1]);
-                     }
-                     else if (tempDisplayText.Contains('*'))
-                     {
-                         total = double.Parse(tempArray[0]) * double.Parse(tempArray[1]);
-                     }
-                     else if (tempDisplayText.Contains('/'))
-                     {
-                         total = double.Parse(tempArray[0]) / double.Parse(tempArray[1]);
-                         tempArray.
-                     }
-                 }
-                 else
-                 {
-                     total = double.Parse(tempArray[0]);
-                 }*/
-
+                }  
             }
 
-            /*if (tempDisplayText.Contains('+'))
-            {
-                tempArray = tempDisplayText.Split('+');
-                if (tempArray.Length == 2)
-                {
-                    total = double.Parse(tempArray[0]) + double.Parse(tempArray[1]);
-                }
-                else
-                {
-                    total = double.Parse(tempArray[0]);
-                }
-
-            }
-            else if (tempDisplayText.Contains('-'))
-            {
-                tempArray = tempDisplayText.Split('-');
-                total = float.Parse(tempArray[0]) - float.Parse(tempArray[1]);
-
-            }
-            else if (tempDisplayText.Contains('*'))
-            {
-                tempArray = tempDisplayText.Split('*');
-                total = float.Parse(tempArray[0]) * float.Parse(tempArray[1]);
-
-            }
-            else if (tempDisplayText.Contains('/'))
-            {
-                tempArray = tempDisplayText.Split('/');
-                total = float.Parse(tempArray[0]) / float.Parse(tempArray[1]);
-
-            }
-            else
-            {
-            }*/
+      
             txtTotal.Text = total.ToString();
             txtDisplay.Text = tempDisplayText;
 
@@ -267,114 +173,44 @@ namespace Calculator
 
         private void Button1_Click(object sender, EventArgs e)
         {
-            /* if (txtTotal.Text != "0")
-             {
-                txtDisplay.Text = button1.Text;
-             }
-             else
-             {*/
             txtDisplay.Text += button1.Text;
-            //}
         }
         private void Button2_Click(object sender, EventArgs e)
         {
-            /* if (txtTotal.Text == "0")
-             {
-                 txtDisplay.Text = button2.Text;
-
-             }
-             else
-             {*/
             txtDisplay.Text += button2.Text;
-            //}
         }
 
         private void Button3_Click(object sender, EventArgs e)
         {
-            /*if (txtTotal.Text == "0")
-            {
-                txtDisplay.Text = button3.Text;
-
-            }
-            else
-            {*/
             txtDisplay.Text += button3.Text;
-            //}
         }
 
         private void Button4_Click(object sender, EventArgs e)
         {
-            /*  if (txtTotal.Text == "0")
-              {
-                  txtDisplay.Text = button4.Text;
-
-              }
-              else
-              {*/
             txtDisplay.Text += button4.Text;
-            //}
         }
         private void Button5_Click(object sender, EventArgs e)
         {
-            /* if (txtTotal.Text == "0")
-             {
-                 txtDisplay.Text = button5.Text;
-
-             }
-             else
-             {*/
             txtDisplay.Text += button5.Text;
-            //}
         }
         private void Button6_Click(object sender, EventArgs e)
         {
-            /*if (txtTotal.Text == "0")
-            {
-                txtDisplay.Text = button6.Text;
-
-            }
-            else
-            {*/
             txtDisplay.Text += button6.Text;
-            // }
         }
 
         private void Button7_Click(object sender, EventArgs e)
         {
-            /*  if (txtTotal.Text == "0")
-              {
-                  txtDisplay.Text = button7.Text;
-
-              }
-              else
-              {*/
             txtDisplay.Text += button7.Text;
-            //}
         }
 
         private void Button8_Click(object sender, EventArgs e)
         {
-            /*if (txtTotal.Text == "0")
-            {
-                txtDisplay.Text = button8.Text;
-
-            }
-            else
-            {*/
             txtDisplay.Text += button8.Text;
-            // }
         }
 
         private void Button9_Click(object sender, EventArgs e)
         {
-            /*if (txtTotal.Text == "0")
-            {
-                txtDisplay.Text = button9.Text;
-            }
-            else
-            {*/
             txtDisplay.Text += button9.Text;
-            // }
         }
 
         private void Button0_Click(object sender, EventArgs e)
@@ -392,7 +228,6 @@ namespace Calculator
             {
                 txtDisplay.Text += btnPlus.Text;
             }
-            //getTotal(btnPlus.Text);
         }
 
         private void BtnDivide_Click(object sender, EventArgs e)
@@ -405,7 +240,6 @@ namespace Calculator
             {
                 txtDisplay.Text += btnDivide.Text;
             }
-            // getTotal(btnDivide.Text);
         }
 
         private void BtnMultiply_Click(object sender, EventArgs e)
@@ -418,7 +252,6 @@ namespace Calculator
             {
                 txtDisplay.Text += btnMultiply.Text;
             }
-            //   getTotal(btnMultiply.Text);
         }
 
         private void BtnMinus_Click(object sender, EventArgs e)
@@ -431,7 +264,6 @@ namespace Calculator
             {
                 txtDisplay.Text += btnMinus.Text;
             }
-            //   getTotal(btnMinus.Text);
         }
         private void BtnEquals_Click(object sender, EventArgs e)
         {
